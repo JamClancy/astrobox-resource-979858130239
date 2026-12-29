@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "979858130239",
+    "restype": "watchface",
+    "name": "鱼跃",
+    "description": "一条鱼在时间上方游动，吐出一串小气泡。手环读到的心率越高，鱼尾摆得越快。左侧的鱼钩有自己的节奏，每 4.8 秒轻轻摇摆一个来回。\n午后，鱼身上的条纹泛着薄荷绿。入夜后，鱼纹和表盘边框渐渐转成蓝紫色。抬腕就能看到时间、星期和日期，上方是天气与电量，下方是心率、步数和消耗的热量。\n适用于小米手环 10 Pro，支持 12／24 小时制。天气取自手环最近同步的数据，温度以 ℃ 显示。缺少有效心率时游鱼暂停。本版仅提供亮屏表盘。",
+    "preview": [
+      "media/preview-01-fish.jpg",
+      "media/preview-02-heartbeat.jpg",
+      "media/preview-03-colors.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "bandbbs_5198743",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.10.0",
+      "file_name": "downloads/fish-leap-0.4.6.face",
+      "versionCode": 2560
+    }
+  },
+  "ext": {}
+}
